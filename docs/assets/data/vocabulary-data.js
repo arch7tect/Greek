@@ -1,7 +1,7 @@
 window.GREEK_VOCABULARY = {
   "source": "docs/vocabulary/lesson-*.md",
-  "total": 1137,
-  "core": 830,
+  "total": 1154,
+  "core": 847,
   "topics": {
     "calendar": {
       "title": "Календарь",
@@ -398,6 +398,14 @@ window.GREEK_VOCABULARY = {
     "23": {
       "total": 127,
       "core": 111
+    },
+    "24": {
+      "total": 34,
+      "core": 31
+    },
+    "25": {
+      "total": 30,
+      "core": 27
     }
   },
   "words": [
@@ -436,7 +444,8 @@ window.GREEK_VOCABULARY = {
       "id": "η βιολογία",
       "lesson": "01",
       "lessons": [
-        "01"
+        "01",
+        "25"
       ],
       "greek": "η βιολογία",
       "transcription": "[i violoˈyia]",
@@ -1504,7 +1513,8 @@ window.GREEK_VOCABULARY = {
         "16",
         "18",
         "19",
-        "23"
+        "23",
+        "25"
       ],
       "greek": "είμαι",
       "transcription": "[ˈime]",
@@ -2149,7 +2159,8 @@ window.GREEK_VOCABULARY = {
         "03",
         "10",
         "11",
-        "12"
+        "12",
+        "25"
       ],
       "greek": "η δασκάλα",
       "transcription": "[i ðaˈskala]",
@@ -2173,7 +2184,8 @@ window.GREEK_VOCABULARY = {
       "id": "εδώ",
       "lesson": "03",
       "lessons": [
-        "03"
+        "03",
+        "25"
       ],
       "greek": "εδώ",
       "transcription": "[eˈðo]",
@@ -2333,7 +2345,8 @@ window.GREEK_VOCABULARY = {
       "lessons": [
         "03",
         "19",
-        "23"
+        "23",
+        "25"
       ],
       "greek": "ξέρω",
       "transcription": "[ˈksero]",
@@ -2709,7 +2722,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "04",
       "lessons": [
         "04",
-        "17"
+        "17",
+        "25"
       ],
       "greek": "μαζί",
       "transcription": "[maˈzi]",
@@ -2753,7 +2767,9 @@ window.GREEK_VOCABULARY = {
         "12",
         "16",
         "18",
-        "23"
+        "23",
+        "24",
+        "25"
       ],
       "greek": "μένω",
       "transcription": "[ˈmeno]",
@@ -2964,7 +2980,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "04",
       "lessons": [
         "04",
-        "23"
+        "23",
+        "25"
       ],
       "greek": "σπουδάζω",
       "transcription": "[spuˈðazo]",
@@ -3035,7 +3052,8 @@ window.GREEK_VOCABULARY = {
         "04",
         "16",
         "17",
-        "20"
+        "20",
+        "24"
       ],
       "greek": "φεύγω",
       "transcription": "[ˈfevɣo]",
@@ -3242,7 +3260,8 @@ window.GREEK_VOCABULARY = {
         "15",
         "16",
         "18",
-        "19"
+        "19",
+        "25"
       ],
       "greek": "βλέπω",
       "transcription": "[ˈvlepo]",
@@ -3498,7 +3517,8 @@ window.GREEK_VOCABULARY = {
         "13",
         "17",
         "19",
-        "20"
+        "20",
+        "25"
       ],
       "greek": "το εισιτήριο",
       "transcription": "[to isiˈtirio]",
@@ -3923,7 +3943,8 @@ window.GREEK_VOCABULARY = {
       "lessons": [
         "05",
         "13",
-        "18"
+        "18",
+        "25"
       ],
       "greek": "το πανεπιστήμιο",
       "transcription": "[to panepiˈstimio]",
@@ -4002,7 +4023,8 @@ window.GREEK_VOCABULARY = {
         "13",
         "15",
         "16",
-        "23"
+        "23",
+        "24"
       ],
       "greek": "πίνω",
       "transcription": "[ˈpino]",
@@ -4289,7 +4311,8 @@ window.GREEK_VOCABULARY = {
         "11",
         "19",
         "20",
-        "21"
+        "21",
+        "24"
       ],
       "greek": "ο χάρτης",
       "transcription": "[o ˈhartis]",
@@ -4584,7 +4607,8 @@ window.GREEK_VOCABULARY = {
         "11",
         "13",
         "17",
-        "23"
+        "23",
+        "25"
       ],
       "greek": "η δουλειά",
       "transcription": "[i ðuˈlya]",
@@ -4976,7 +5000,8 @@ window.GREEK_VOCABULARY = {
         "06",
         "16",
         "18",
-        "19"
+        "19",
+        "25"
       ],
       "greek": "η πόλη",
       "transcription": "[i ˈpoli]",
@@ -5247,7 +5272,8 @@ window.GREEK_VOCABULARY = {
       "id": "η γιαγιά",
       "lesson": "07",
       "lessons": [
-        "07"
+        "07",
+        "24"
       ],
       "greek": "η γιαγιά",
       "transcription": "[i yaˈya]",
@@ -5561,7 +5587,8 @@ window.GREEK_VOCABULARY = {
         "16",
         "17",
         "18",
-        "23"
+        "23",
+        "24"
       ],
       "greek": "ξυπνάω",
       "transcription": "[ksiˈpnao]",
@@ -5945,7 +5972,8 @@ window.GREEK_VOCABULARY = {
         "13",
         "17",
         "18",
-        "19"
+        "19",
+        "24"
       ],
       "greek": "βγαίνω",
       "transcription": "[ˈvɣeno]",
@@ -6082,7 +6110,8 @@ window.GREEK_VOCABULARY = {
       "id": "η θεία",
       "lesson": "08",
       "lessons": [
-        "08"
+        "08",
+        "24"
       ],
       "greek": "η θεία",
       "transcription": "[i ˈθia]",
@@ -6152,7 +6181,8 @@ window.GREEK_VOCABULARY = {
         "13",
         "14",
         "17",
-        "23"
+        "23",
+        "24"
       ],
       "greek": "το κρύο",
       "transcription": "[to ˈkrio]",
@@ -6169,7 +6199,8 @@ window.GREEK_VOCABULARY = {
         "18",
         "19",
         "20",
-        "21"
+        "21",
+        "24"
       ],
       "greek": "το λεωφορείο",
       "transcription": "[to leofoˈrio]",
@@ -6688,7 +6719,8 @@ window.GREEK_VOCABULARY = {
       "id": "ασχολούμαι",
       "lesson": "09",
       "lessons": [
-        "09"
+        "09",
+        "25"
       ],
       "greek": "ασχολούμαι",
       "transcription": "[ashoˈlume]",
@@ -7244,7 +7276,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "09",
       "lessons": [
         "09",
-        "13"
+        "13",
+        "24"
       ],
       "greek": "σε λίγο",
       "transcription": "[se ˈliɣo]",
@@ -7655,7 +7688,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "10",
       "lessons": [
         "10",
-        "19"
+        "19",
+        "25"
       ],
       "greek": "εκεί",
       "transcription": "[eˈki]",
@@ -9681,7 +9715,8 @@ window.GREEK_VOCABULARY = {
         "15",
         "17",
         "18",
-        "23"
+        "23",
+        "24"
       ],
       "greek": "κοιμάμαι",
       "transcription": "[kiˈmame]",
@@ -9976,7 +10011,8 @@ window.GREEK_VOCABULARY = {
         "15",
         "16",
         "17",
-        "19"
+        "19",
+        "24"
       ],
       "greek": "πάω",
       "transcription": "[ˈpao]",
@@ -10529,7 +10565,8 @@ window.GREEK_VOCABULARY = {
         "16",
         "17",
         "18",
-        "23"
+        "23",
+        "24"
       ],
       "greek": "τρώω",
       "transcription": "[ˈtroo]",
@@ -11093,7 +11130,8 @@ window.GREEK_VOCABULARY = {
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "24"
       ],
       "greek": "το μεσημεριανό",
       "transcription": "[to mesimeriaˈno]",
@@ -11150,7 +11188,8 @@ window.GREEK_VOCABULARY = {
         "16",
         "17",
         "18",
-        "23"
+        "23",
+        "24"
       ],
       "greek": "πάντα",
       "transcription": "[ˈpanda]",
@@ -11241,7 +11280,8 @@ window.GREEK_VOCABULARY = {
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "24"
       ],
       "greek": "ποτέ",
       "transcription": "[poˈte]",
@@ -11570,7 +11610,9 @@ window.GREEK_VOCABULARY = {
       "id": "η εκδρομή",
       "lesson": "15",
       "lessons": [
-        "15"
+        "15",
+        "24",
+        "25"
       ],
       "greek": "η εκδρομή",
       "transcription": "[i ekðroˈmi]",
@@ -11884,7 +11926,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "16",
       "lessons": [
         "16",
-        "18"
+        "18",
+        "24"
       ],
       "greek": "έρχομαι",
       "transcription": "[ˈerhome]",
@@ -11970,7 +12013,8 @@ window.GREEK_VOCABULARY = {
       "lessons": [
         "16",
         "18",
-        "23"
+        "23",
+        "25"
       ],
       "greek": "μου αρέσει",
       "transcription": "[mu aˈresi]",
@@ -12019,7 +12063,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "16",
       "lessons": [
         "16",
-        "18"
+        "18",
+        "25"
       ],
       "greek": "η παρέα",
       "transcription": "[i paˈrea]",
@@ -12284,7 +12329,9 @@ window.GREEK_VOCABULARY = {
       "id": "η διαμονή",
       "lesson": "17",
       "lessons": [
-        "17"
+        "17",
+        "24",
+        "25"
       ],
       "greek": "η διαμονή",
       "transcription": "[i ðiamoˈni]",
@@ -13153,7 +13200,8 @@ window.GREEK_VOCABULARY = {
       "id": "η αφετηρία",
       "lesson": "19",
       "lessons": [
-        "19"
+        "19",
+        "24"
       ],
       "greek": "η αφετηρία",
       "transcription": "[i afetiˈria]",
@@ -13218,7 +13266,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "19",
       "lessons": [
         "19",
-        "20"
+        "20",
+        "24"
       ],
       "greek": "η γραμμή",
       "transcription": "[i ɣraˈmi]",
@@ -13232,7 +13281,8 @@ window.GREEK_VOCABULARY = {
       "lessons": [
         "19",
         "20",
-        "21"
+        "21",
+        "24"
       ],
       "greek": "η διαδρομή",
       "transcription": "[i ðiaðroˈmi]",
@@ -13409,7 +13459,8 @@ window.GREEK_VOCABULARY = {
       "lessons": [
         "19",
         "21",
-        "23"
+        "23",
+        "24"
       ],
       "greek": "η κίνηση",
       "transcription": "[i ˈkinisi]",
@@ -13797,7 +13848,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "19",
       "lessons": [
         "19",
-        "20"
+        "20",
+        "24"
       ],
       "greek": "φτάνω",
       "transcription": "[ˈftano]",
@@ -14285,7 +14337,8 @@ window.GREEK_VOCABULARY = {
       "id": "το ταξιδιωτικό γραφείο",
       "lesson": "20",
       "lessons": [
-        "20"
+        "20",
+        "24"
       ],
       "greek": "το ταξιδιωτικό γραφείο",
       "transcription": "[to taksiðiotiˈko ɣraˈfio]",
@@ -14806,7 +14859,8 @@ window.GREEK_VOCABULARY = {
       "id": "μου αρέσουν",
       "lesson": "23",
       "lessons": [
-        "23"
+        "23",
+        "25"
       ],
       "greek": "μου αρέσουν",
       "transcription": "[mu aˈresun]",
@@ -14902,7 +14956,8 @@ window.GREEK_VOCABULARY = {
       "id": "σου αρέσει",
       "lesson": "23",
       "lessons": [
-        "23"
+        "23",
+        "25"
       ],
       "greek": "σου αρέσει",
       "transcription": "[su aˈresi]",
@@ -14968,6 +15023,210 @@ window.GREEK_VOCABULARY = {
       "transcription": "[ta ˈpsonya]",
       "meaning": "покупки",
       "note": "устойчивое употребление во мн. ч.",
+      "core": true
+    },
+    {
+      "id": "το διάβασμα",
+      "lesson": "24",
+      "lessons": [
+        "24"
+      ],
+      "greek": "το διάβασμα",
+      "transcription": "[to ˈðiavazma]",
+      "meaning": "чтение; занятия",
+      "note": "τα διαβάσματα [ta ðiaˈvazmata]",
+      "core": true
+    },
+    {
+      "id": "το δίκλινο δωμάτιο",
+      "lesson": "24",
+      "lessons": [
+        "24"
+      ],
+      "greek": "το δίκλινο δωμάτιο",
+      "transcription": "[to ˈðiklino ðoˈmatio]",
+      "meaning": "двухместный номер",
+      "note": "τα δίκλινα δωμάτια [ta ˈðiklina ðoˈmatia]",
+      "core": true
+    },
+    {
+      "id": "η θέα",
+      "lesson": "24",
+      "lessons": [
+        "24"
+      ],
+      "greek": "η θέα",
+      "transcription": "[i ˈθea]",
+      "meaning": "вид из окна; вид",
+      "note": "οι θέες [i ˈθees]",
+      "core": true
+    },
+    {
+      "id": "η καθυστέρηση",
+      "lesson": "24",
+      "lessons": [
+        "24"
+      ],
+      "greek": "η καθυστέρηση",
+      "transcription": "[i kaθiˈsterisi]",
+      "meaning": "задержка",
+      "note": "οι καθυστερήσεις [i kaθisteˈrisis]",
+      "core": true
+    },
+    {
+      "id": "η κατασκήνωση",
+      "lesson": "24",
+      "lessons": [
+        "24"
+      ],
+      "greek": "η κατασκήνωση",
+      "transcription": "[i katasˈkinosi]",
+      "meaning": "лагерь; кемпинг",
+      "note": "οι κατασκηνώσεις [i kataskiˈnosis]",
+      "core": true
+    },
+    {
+      "id": "το σπήλαιο",
+      "lesson": "24",
+      "lessons": [
+        "24"
+      ],
+      "greek": "το σπήλαιο",
+      "transcription": "[to ˈspileo]",
+      "meaning": "пещера",
+      "note": "τα σπήλαια [ta ˈspilea]",
+      "core": true
+    },
+    {
+      "id": "το τζαμί",
+      "lesson": "24",
+      "lessons": [
+        "24"
+      ],
+      "greek": "το τζαμί",
+      "transcription": "[to dzaˈmi]",
+      "meaning": "мечеть",
+      "note": "τα τζαμιά [ta dzaˈmya]",
+      "core": true
+    },
+    {
+      "id": "η φωτογραφική μηχανή",
+      "lesson": "24",
+      "lessons": [
+        "24"
+      ],
+      "greek": "η φωτογραφική μηχανή",
+      "transcription": "[i fotoɣrafiˈki mihaˈni]",
+      "meaning": "фотоаппарат",
+      "note": "οι φωτογραφικές μηχανές [i fotoɣrafiˈkes mihaˈnes]",
+      "core": true
+    },
+    {
+      "id": "γνωρίζω",
+      "lesson": "25",
+      "lessons": [
+        "25"
+      ],
+      "greek": "γνωρίζω",
+      "transcription": "[ɣnoˈrizo]",
+      "meaning": "знаю; знакомлю",
+      "note": "γνωρίζεις [ɣnoˈrizis] — знаешь, знаком с кем-то",
+      "core": true
+    },
+    {
+      "id": "κανέναν",
+      "lesson": "25",
+      "lessons": [
+        "25"
+      ],
+      "greek": "κανέναν",
+      "transcription": "[kaˈnenan]",
+      "meaning": "кого-нибудь; никого с отрицанием",
+      "note": "винительный мужского рода",
+      "core": true
+    },
+    {
+      "id": "λατρεύω",
+      "lesson": "25",
+      "lessons": [
+        "25"
+      ],
+      "greek": "λατρεύω",
+      "transcription": "[laˈtrevo]",
+      "meaning": "обожаю",
+      "note": "τα λατρεύω [ta laˈtrevo] — я их обожаю",
+      "core": true
+    },
+    {
+      "id": "Με τι ασχολείσαι;",
+      "lesson": "25",
+      "lessons": [
+        "25"
+      ],
+      "greek": "Με τι ασχολείσαι;",
+      "transcription": "[me ti ashoˈlise]",
+      "meaning": "Чем ты занимаешься?",
+      "note": "вежливо: Με τι ασχολείστε; [me ti ashoˈliste]",
+      "core": true
+    },
+    {
+      "id": "η νηπιαγωγός",
+      "lesson": "25",
+      "lessons": [
+        "25"
+      ],
+      "greek": "η νηπιαγωγός",
+      "transcription": "[i nipiaɣoˈɣos]",
+      "meaning": "воспитательница детского сада",
+      "note": "οι νηπιαγωγοί [i nipiaɣoˈyi]",
+      "core": true
+    },
+    {
+      "id": "πιο μεγάλος από μένα",
+      "lesson": "25",
+      "lessons": [
+        "25"
+      ],
+      "greek": "πιο μεγάλος από μένα",
+      "transcription": "[pyo meˈɣalos aˈpo ˈmena]",
+      "meaning": "старше меня",
+      "note": "сравнение возраста в диалоге",
+      "core": true
+    },
+    {
+      "id": "πρώτη φορά",
+      "lesson": "25",
+      "lessons": [
+        "25"
+      ],
+      "greek": "πρώτη φορά",
+      "transcription": "[ˈproti foˈra]",
+      "meaning": "в первый раз",
+      "note": "из заголовка диалога",
+      "core": true
+    },
+    {
+      "id": "υπέροχος",
+      "lesson": "25",
+      "lessons": [
+        "25"
+      ],
+      "greek": "υπέροχος",
+      "transcription": "[iˈperohos]",
+      "meaning": "чудесный",
+      "note": "υπέροχη / υπέροχο [iˈperohi / iˈperoho]",
+      "core": true
+    },
+    {
+      "id": "Χαίρω πολύ.",
+      "lesson": "25",
+      "lessons": [
+        "25"
+      ],
+      "greek": "Χαίρω πολύ.",
+      "transcription": "[ˈhero poˈli]",
+      "meaning": "Очень приятно.",
+      "note": "формула знакомства",
       "core": true
     }
   ]
