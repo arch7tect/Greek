@@ -17,6 +17,8 @@ WORK = 'taxidi-stin-ellada-1-workbook.pdf'
 GRAMMAR = 'afto-akrivos-a.pdf'
 # Verified assignments and printed/PDF mappings: docs/homework/lesson-*.md.
 PACKS = {
+    '27': [('../lessons/27/lesson-27-practice.pdf', [1, 2, 3, 4, 5])],
+    '26': [(WORK, [34])],
     '25': [('../lessons/25/lesson-25-materials.pdf', [8])],
     '24': [('../lessons/24/lesson-24-materials.pdf', [4]), (WORK, [31, 32, 33])],
     '23': [(MAIN, [100, 101, 102])],

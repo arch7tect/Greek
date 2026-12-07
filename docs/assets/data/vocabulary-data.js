@@ -1,7 +1,7 @@
 window.GREEK_VOCABULARY = {
   "source": "docs/vocabulary/lesson-*.md",
-  "total": 1154,
-  "core": 847,
+  "total": 1178,
+  "core": 871,
   "topics": {
     "calendar": {
       "title": "Календарь",
@@ -406,6 +406,14 @@ window.GREEK_VOCABULARY = {
     "25": {
       "total": 30,
       "core": 27
+    },
+    "26": {
+      "total": 44,
+      "core": 40
+    },
+    "27": {
+      "total": 35,
+      "core": 32
     }
   },
   "words": [
@@ -482,7 +490,8 @@ window.GREEK_VOCABULARY = {
       "id": "το δάσος",
       "lesson": "01",
       "lessons": [
-        "01"
+        "01",
+        "26"
       ],
       "greek": "το δάσος",
       "transcription": "[to ˈðasos]",
@@ -1015,7 +1024,8 @@ window.GREEK_VOCABULARY = {
       "id": "η τιμή",
       "lesson": "01",
       "lessons": [
-        "01"
+        "01",
+        "27"
       ],
       "greek": "η τιμή",
       "transcription": "[i tiˈmi]",
@@ -1256,7 +1266,8 @@ window.GREEK_VOCABULARY = {
       "id": "το γάλα",
       "lesson": "02",
       "lessons": [
-        "02"
+        "02",
+        "27"
       ],
       "greek": "το γάλα",
       "transcription": "[to ˈɣala]",
@@ -1767,7 +1778,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "02",
       "lessons": [
         "02",
-        "16"
+        "16",
+        "27"
       ],
       "greek": "η μπίρα",
       "transcription": "[i ˈbira]",
@@ -1879,7 +1891,8 @@ window.GREEK_VOCABULARY = {
         "11",
         "17",
         "19",
-        "23"
+        "23",
+        "26"
       ],
       "greek": "η οικογένεια",
       "transcription": "[i ikoˈyenia]",
@@ -1958,7 +1971,8 @@ window.GREEK_VOCABULARY = {
         "02",
         "19",
         "20",
-        "21"
+        "21",
+        "26"
       ],
       "greek": "το πλοίο",
       "transcription": "[to ˈplio]",
@@ -2474,7 +2488,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "04",
       "lessons": [
         "04",
-        "18"
+        "18",
+        "26"
       ],
       "greek": "γιατί",
       "transcription": "[yaˈti]",
@@ -3053,7 +3068,8 @@ window.GREEK_VOCABULARY = {
         "16",
         "17",
         "20",
-        "24"
+        "24",
+        "26"
       ],
       "greek": "φεύγω",
       "transcription": "[ˈfevɣo]",
@@ -3078,7 +3094,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "05",
       "lessons": [
         "05",
-        "19"
+        "19",
+        "27"
       ],
       "greek": "αγοράζω",
       "transcription": "[aɣoˈrazo]",
@@ -3277,7 +3294,8 @@ window.GREEK_VOCABULARY = {
         "12",
         "14",
         "17",
-        "18"
+        "18",
+        "26"
       ],
       "greek": "η βόλτα",
       "transcription": "[i ˈvolta]",
@@ -3518,7 +3536,8 @@ window.GREEK_VOCABULARY = {
         "17",
         "19",
         "20",
-        "25"
+        "25",
+        "27"
       ],
       "greek": "το εισιτήριο",
       "transcription": "[to isiˈtirio]",
@@ -3615,7 +3634,8 @@ window.GREEK_VOCABULARY = {
         "16",
         "17",
         "18",
-        "19"
+        "19",
+        "27"
       ],
       "greek": "η εφημερίδα",
       "transcription": "[i efimeˈriða]",
@@ -3905,7 +3925,8 @@ window.GREEK_VOCABULARY = {
       "id": "ορίστε",
       "lesson": "05",
       "lessons": [
-        "05"
+        "05",
+        "27"
       ],
       "greek": "ορίστε",
       "transcription": "[oˈriste]",
@@ -4115,7 +4136,8 @@ window.GREEK_VOCABULARY = {
       "lessons": [
         "05",
         "18",
-        "20"
+        "20",
+        "26"
       ],
       "greek": "το σουβλάκι",
       "transcription": "[to suˈvlaki]",
@@ -4932,7 +4954,8 @@ window.GREEK_VOCABULARY = {
       "lessons": [
         "06",
         "21",
-        "23"
+        "23",
+        "26"
       ],
       "greek": "όμως",
       "transcription": "[ˈomos]",
@@ -5162,7 +5185,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "06",
       "lessons": [
         "06",
-        "10"
+        "10",
+        "27"
       ],
       "greek": "το ψωμί",
       "transcription": "[to psoˈmi]",
@@ -5545,7 +5569,8 @@ window.GREEK_VOCABULARY = {
         "15",
         "16",
         "18",
-        "23"
+        "23",
+        "26"
       ],
       "greek": "μαγειρεύω",
       "transcription": "[mayiˈrevo]",
@@ -5588,7 +5613,8 @@ window.GREEK_VOCABULARY = {
         "17",
         "18",
         "23",
-        "24"
+        "24",
+        "26"
       ],
       "greek": "ξυπνάω",
       "transcription": "[ksiˈpnao]",
@@ -6375,7 +6401,8 @@ window.GREEK_VOCABULARY = {
         "08",
         "13",
         "18",
-        "20"
+        "20",
+        "27"
       ],
       "greek": "προτιμάω",
       "transcription": "[protiˈmao]",
@@ -6407,7 +6434,8 @@ window.GREEK_VOCABULARY = {
         "08",
         "13",
         "14",
-        "17"
+        "17",
+        "26"
       ],
       "greek": "το σαββατοκύριακο",
       "transcription": "[to savatokiˈriako]",
@@ -7726,7 +7754,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "10",
       "lessons": [
         "10",
-        "11"
+        "11",
+        "26"
       ],
       "greek": "καθαρίζω",
       "transcription": "[kaθaˈrizo]",
@@ -8075,7 +8104,8 @@ window.GREEK_VOCABULARY = {
       "id": "ο φούρνος",
       "lesson": "10",
       "lessons": [
-        "10"
+        "10",
+        "27"
       ],
       "greek": "ο φούρνος",
       "transcription": "[o ˈfurnos]",
@@ -8513,7 +8543,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "11",
       "lessons": [
         "11",
-        "19"
+        "19",
+        "26"
       ],
       "greek": "ο κήπος",
       "transcription": "[o ˈkipos]",
@@ -8956,7 +8987,8 @@ window.GREEK_VOCABULARY = {
       "id": "το ευρώ",
       "lesson": "12",
       "lessons": [
-        "12"
+        "12",
+        "27"
       ],
       "greek": "το ευρώ",
       "transcription": "[to evˈro]",
@@ -9007,7 +9039,8 @@ window.GREEK_VOCABULARY = {
       "lessons": [
         "12",
         "13",
-        "19"
+        "19",
+        "27"
       ],
       "greek": "το λεπτό",
       "transcription": "[to leˈpto]",
@@ -9097,7 +9130,8 @@ window.GREEK_VOCABULARY = {
       "id": "το πιάτο",
       "lesson": "12",
       "lessons": [
-        "12"
+        "12",
+        "26"
       ],
       "greek": "το πιάτο",
       "transcription": "[to ˈpyato]",
@@ -9135,7 +9169,8 @@ window.GREEK_VOCABULARY = {
       "id": "η σοκολάτα",
       "lesson": "12",
       "lessons": [
-        "12"
+        "12",
+        "27"
       ],
       "greek": "η σοκολάτα",
       "transcription": "[i sokoˈlata]",
@@ -9280,7 +9315,8 @@ window.GREEK_VOCABULARY = {
         "15",
         "16",
         "17",
-        "23"
+        "23",
+        "26"
       ],
       "greek": "το απόγευμα",
       "transcription": "[to aˈpoyevma]",
@@ -9322,7 +9358,8 @@ window.GREEK_VOCABULARY = {
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "26"
       ],
       "greek": "αργά",
       "transcription": "[arˈɣa]",
@@ -9364,7 +9401,8 @@ window.GREEK_VOCABULARY = {
         "16",
         "17",
         "18",
-        "23"
+        "23",
+        "26"
       ],
       "greek": "το βράδυ",
       "transcription": "[to ˈvraði]",
@@ -9716,7 +9754,8 @@ window.GREEK_VOCABULARY = {
         "17",
         "18",
         "23",
-        "24"
+        "24",
+        "26"
       ],
       "greek": "κοιμάμαι",
       "transcription": "[kiˈmame]",
@@ -9819,7 +9858,8 @@ window.GREEK_VOCABULARY = {
         "15",
         "16",
         "17",
-        "23"
+        "23",
+        "26"
       ],
       "greek": "το μεσημέρι",
       "transcription": "[to mesiˈmeri]",
@@ -9835,7 +9875,8 @@ window.GREEK_VOCABULARY = {
         "14",
         "16",
         "18",
-        "19"
+        "19",
+        "26"
       ],
       "greek": "μετά",
       "transcription": "[meˈta]",
@@ -9916,7 +9957,8 @@ window.GREEK_VOCABULARY = {
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "26"
       ],
       "greek": "νωρίς",
       "transcription": "[noˈris]",
@@ -10103,7 +10145,8 @@ window.GREEK_VOCABULARY = {
         "15",
         "16",
         "17",
-        "23"
+        "23",
+        "26"
       ],
       "greek": "το πρωί",
       "transcription": "[to proˈi]",
@@ -10128,7 +10171,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "13",
       "lessons": [
         "13",
-        "18"
+        "18",
+        "26"
       ],
       "greek": "το Σάββατο",
       "transcription": "[to ˈsavato]",
@@ -10534,7 +10578,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "13",
       "lessons": [
         "13",
-        "21"
+        "21",
+        "26"
       ],
       "greek": "τρέχω",
       "transcription": "[ˈtreho]",
@@ -11144,7 +11189,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "14",
       "lessons": [
         "14",
-        "16"
+        "16",
+        "27"
       ],
       "greek": "το νερό",
       "transcription": "[to neˈro]",
@@ -11159,7 +11205,8 @@ window.GREEK_VOCABULARY = {
         "14",
         "17",
         "19",
-        "23"
+        "23",
+        "27"
       ],
       "greek": "το παγωτό",
       "transcription": "[to paɣoˈto]",
@@ -11585,7 +11632,8 @@ window.GREEK_VOCABULARY = {
         "15",
         "17",
         "18",
-        "19"
+        "19",
+        "26"
       ],
       "greek": "γυρίζω",
       "transcription": "[yiˈrizo]",
@@ -11711,7 +11759,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "15",
       "lessons": [
         "15",
-        "19"
+        "19",
+        "26"
       ],
       "greek": "όταν",
       "transcription": "[ˈotan]",
@@ -11927,7 +11976,8 @@ window.GREEK_VOCABULARY = {
       "lessons": [
         "16",
         "18",
-        "24"
+        "24",
+        "26"
       ],
       "greek": "έρχομαι",
       "transcription": "[ˈerhome]",
@@ -11999,7 +12049,8 @@ window.GREEK_VOCABULARY = {
       "id": "λείπω",
       "lesson": "16",
       "lessons": [
-        "16"
+        "16",
+        "26"
       ],
       "greek": "λείπω",
       "transcription": "[ˈlipo]",
@@ -12221,7 +12272,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "16",
       "lessons": [
         "16",
-        "19"
+        "19",
+        "27"
       ],
       "greek": "ο χυμός",
       "transcription": "[o hiˈmos]",
@@ -12281,7 +12333,8 @@ window.GREEK_VOCABULARY = {
       "id": "η απόδειξη",
       "lesson": "17",
       "lessons": [
-        "17"
+        "17",
+        "27"
       ],
       "greek": "η απόδειξη",
       "transcription": "[i aˈpoðiksi]",
@@ -12429,7 +12482,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "17",
       "lessons": [
         "17",
-        "21"
+        "21",
+        "26"
       ],
       "greek": "παίρνω τηλέφωνο",
       "transcription": "[ˈperno tiˈlefono]",
@@ -12442,7 +12496,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "17",
       "lessons": [
         "17",
-        "19"
+        "19",
+        "27"
       ],
       "greek": "το περίπτερο",
       "transcription": "[to peˈriptero]",
@@ -12930,7 +12985,8 @@ window.GREEK_VOCABULARY = {
       "id": "το περιοδικό",
       "lesson": "18",
       "lessons": [
-        "18"
+        "18",
+        "27"
       ],
       "greek": "το περιοδικό",
       "transcription": "[to perioðiˈko]",
@@ -13499,7 +13555,8 @@ window.GREEK_VOCABULARY = {
       "lessons": [
         "19",
         "20",
-        "21"
+        "21",
+        "27"
       ],
       "greek": "κοστίζω",
       "transcription": "[koˈstizo]",
@@ -13849,7 +13906,8 @@ window.GREEK_VOCABULARY = {
       "lessons": [
         "19",
         "20",
-        "24"
+        "24",
+        "26"
       ],
       "greek": "φτάνω",
       "transcription": "[ˈftano]",
@@ -13947,7 +14005,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "20",
       "lessons": [
         "20",
-        "21"
+        "21",
+        "26"
       ],
       "greek": "αναχωρώ",
       "transcription": "[anahoˈro]",
@@ -14155,7 +14214,8 @@ window.GREEK_VOCABULARY = {
       "id": "θα ήθελα",
       "lesson": "20",
       "lessons": [
-        "20"
+        "20",
+        "27"
       ],
       "greek": "θα ήθελα",
       "transcription": "[θa ˈiθela]",
@@ -14415,7 +14475,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "21",
       "lessons": [
         "21",
-        "23"
+        "23",
+        "26"
       ],
       "greek": "ο ελεύθερος χρόνος",
       "transcription": "[o eˈlefθeros ˈhronos]",
@@ -14667,7 +14728,8 @@ window.GREEK_VOCABULARY = {
       "id": "τηλεφωνώ",
       "lesson": "21",
       "lessons": [
-        "21"
+        "21",
+        "26"
       ],
       "greek": "τηλεφωνώ",
       "transcription": "[tilefoˈno]",
@@ -15017,7 +15079,8 @@ window.GREEK_VOCABULARY = {
       "id": "τα ψώνια",
       "lesson": "23",
       "lessons": [
-        "23"
+        "23",
+        "26"
       ],
       "greek": "τα ψώνια",
       "transcription": "[ta ˈpsonya]",
@@ -15227,6 +15290,294 @@ window.GREEK_VOCABULARY = {
       "transcription": "[ˈhero poˈli]",
       "meaning": "Очень приятно.",
       "note": "формула знакомства",
+      "core": true
+    },
+    {
+      "id": "βγάζω τον σκύλο βόλτα",
+      "lesson": "26",
+      "lessons": [
+        "26"
+      ],
+      "greek": "βγάζω τον σκύλο βόλτα",
+      "transcription": "[ˈvɣazo ton ˈskilo ˈvolta]",
+      "meaning": "выгуливаю собаку",
+      "note": "из пометки к фото",
+      "core": true
+    },
+    {
+      "id": "η εργασία",
+      "lesson": "26",
+      "lessons": [
+        "26"
+      ],
+      "greek": "η εργασία",
+      "transcription": "[i erɣaˈsia]",
+      "meaning": "работа; учебное задание",
+      "note": "οι εργασίες [i erɣaˈsies]",
+      "core": true
+    },
+    {
+      "id": "κατά τις δύο",
+      "lesson": "26",
+      "lessons": [
+        "26"
+      ],
+      "greek": "κατά τις δύο",
+      "transcription": "[kaˈta tis ˈðio]",
+      "meaning": "около двух часов",
+      "note": "приблизительное время",
+      "core": true
+    },
+    {
+      "id": "το καφεδάκι",
+      "lesson": "26",
+      "lessons": [
+        "26"
+      ],
+      "greek": "το καφεδάκι",
+      "transcription": "[to kafeˈðaki]",
+      "meaning": "кофе, чашечка кофе",
+      "note": "τα καφεδάκια [ta kafeˈðakya]",
+      "core": true
+    },
+    {
+      "id": "μου λείπεις",
+      "lesson": "26",
+      "lessons": [
+        "26"
+      ],
+      "greek": "μου λείπεις",
+      "transcription": "[mu ˈlipis]",
+      "meaning": "я скучаю по тебе",
+      "note": "из пометки к тексту о Томасе",
+      "core": true
+    },
+    {
+      "id": "νιώθω",
+      "lesson": "26",
+      "lessons": [
+        "26"
+      ],
+      "greek": "νιώθω",
+      "transcription": "[ˈnyoθo]",
+      "meaning": "чувствую себя",
+      "note": "νιώθω μια χαρά [ˈnyoθo mya haˈra] — чувствую себя отлично",
+      "core": true
+    },
+    {
+      "id": "το παστίτσιο",
+      "lesson": "26",
+      "lessons": [
+        "26"
+      ],
+      "greek": "το παστίτσιο",
+      "transcription": "[to paˈstitsio]",
+      "meaning": "пастицио, запеканка из макарон",
+      "note": "τα παστίτσια [ta paˈstitsya]",
+      "core": true
+    },
+    {
+      "id": "πλένω τα πιάτα",
+      "lesson": "26",
+      "lessons": [
+        "26"
+      ],
+      "greek": "πλένω τα πιάτα",
+      "transcription": "[ˈpleno ta ˈpyata]",
+      "meaning": "мою посуду",
+      "note": "из аудирования",
+      "core": true
+    },
+    {
+      "id": "το τοστάκι",
+      "lesson": "26",
+      "lessons": [
+        "26"
+      ],
+      "greek": "το τοστάκι",
+      "transcription": "[to toˈstaki]",
+      "meaning": "небольшой тост; маленький сэндвич",
+      "note": "τα τοστάκια [ta toˈstakya]",
+      "core": true
+    },
+    {
+      "id": "το τρέξιμο",
+      "lesson": "26",
+      "lessons": [
+        "26"
+      ],
+      "greek": "το τρέξιμο",
+      "transcription": "[to ˈtreksimo]",
+      "meaning": "бег",
+      "note": "название занятия, обычно ед. ч.",
+      "core": true
+    },
+    {
+      "id": "το δεκάευρο",
+      "lesson": "27",
+      "lessons": [
+        "27"
+      ],
+      "greek": "το δεκάευρο",
+      "transcription": "[to ðeˈkaevro]",
+      "meaning": "купюра в десять евро",
+      "note": "τα δεκάευρα [ta ðeˈkaevra]",
+      "core": true
+    },
+    {
+      "id": "Δεν έχω ψιλά.",
+      "lesson": "27",
+      "lessons": [
+        "27"
+      ],
+      "greek": "Δεν έχω ψιλά.",
+      "transcription": "[ðen ˈeho psiˈla]",
+      "meaning": "У меня нет мелочи.",
+      "note": "готовая реплика",
+      "core": true
+    },
+    {
+      "id": "το δίευρο",
+      "lesson": "27",
+      "lessons": [
+        "27"
+      ],
+      "greek": "το δίευρο",
+      "transcription": "[to ˈðievro]",
+      "meaning": "монета в два евро",
+      "note": "τα δίευρα [ta ˈðievra]",
+      "core": true
+    },
+    {
+      "id": "το εικοσάευρο",
+      "lesson": "27",
+      "lessons": [
+        "27"
+      ],
+      "greek": "το εικοσάευρο",
+      "transcription": "[to ikoˈsaevro]",
+      "meaning": "купюра в двадцать евро",
+      "note": "τα εικοσάευρα [ta ikoˈsaevra]",
+      "core": true
+    },
+    {
+      "id": "ο καπνός",
+      "lesson": "27",
+      "lessons": [
+        "27"
+      ],
+      "greek": "ο καπνός",
+      "transcription": "[o kapˈnos]",
+      "meaning": "табак; дым",
+      "note": "οι καπνοί [i kapˈni], во мн. ч. обычно «дымы», также сорта табака",
+      "core": true
+    },
+    {
+      "id": "Κάτι άλλο;",
+      "lesson": "27",
+      "lessons": [
+        "27"
+      ],
+      "greek": "Κάτι άλλο;",
+      "transcription": "[ˈkati ˈalo]",
+      "meaning": "Что-нибудь ещё?",
+      "note": "вопрос продавца",
+      "core": true
+    },
+    {
+      "id": "το μπουκαλάκι",
+      "lesson": "27",
+      "lessons": [
+        "27"
+      ],
+      "greek": "το μπουκαλάκι",
+      "transcription": "[to bukaˈlaki]",
+      "meaning": "бутылочка",
+      "note": "τα μπουκαλάκια [ta bukaˈlakya]",
+      "core": true
+    },
+    {
+      "id": "το πενηντάευρο",
+      "lesson": "27",
+      "lessons": [
+        "27"
+      ],
+      "greek": "το πενηντάευρο",
+      "transcription": "[to peninˈdaevro]",
+      "meaning": "купюра в пятьдесят евро",
+      "note": "τα πενηντάευρα [ta peninˈdaevra]",
+      "core": true
+    },
+    {
+      "id": "το πεντάευρο",
+      "lesson": "27",
+      "lessons": [
+        "27"
+      ],
+      "greek": "το πεντάευρο",
+      "transcription": "[to peˈndaevro]",
+      "meaning": "купюра в пять евро",
+      "note": "τα πεντάευρα [ta peˈndaevra]",
+      "core": true
+    },
+    {
+      "id": "Πόσο κάνουν όλα μαζί;",
+      "lesson": "27",
+      "lessons": [
+        "27"
+      ],
+      "greek": "Πόσο κάνουν όλα μαζί;",
+      "transcription": "[ˈposo ˈkanun ˈola maˈzi]",
+      "meaning": "Сколько всё стоит вместе?",
+      "note": "общая цена",
+      "core": true
+    },
+    {
+      "id": "τα ρέστα",
+      "lesson": "27",
+      "lessons": [
+        "27"
+      ],
+      "greek": "τα ρέστα",
+      "transcription": "[ta ˈresta]",
+      "meaning": "сдача",
+      "note": "в денежном значении мн. ч.",
+      "core": true
+    },
+    {
+      "id": "η τσίχλα",
+      "lesson": "27",
+      "lessons": [
+        "27"
+      ],
+      "greek": "η τσίχλα",
+      "transcription": "[i ˈtsihla]",
+      "meaning": "жевательная резинка",
+      "note": "οι τσίχλες [i ˈtsihles]",
+      "core": true
+    },
+    {
+      "id": "τα χαρτομάντιλα",
+      "lesson": "27",
+      "lessons": [
+        "27"
+      ],
+      "greek": "τα χαρτομάντιλα",
+      "transcription": "[ta hartoˈmandila]",
+      "meaning": "бумажные носовые платочки",
+      "note": "το χαρτομάντιλο [to hartoˈmandilo]",
+      "core": true
+    },
+    {
+      "id": "τα ψιλά",
+      "lesson": "27",
+      "lessons": [
+        "27"
+      ],
+      "greek": "τα ψιλά",
+      "transcription": "[ta psiˈla]",
+      "meaning": "мелочь",
+      "note": "в денежном значении мн. ч.",
       "core": true
     }
   ]

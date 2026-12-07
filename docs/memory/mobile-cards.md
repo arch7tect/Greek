@@ -48,6 +48,8 @@
 | 23 · вкусы и повторение | [4 карточки](../assets/mobile/lesson-23-phone-cards.pdf) | [А4 — 1 страница](../assets/print/lesson-23-study-card-a4.pdf) | [Смотреть](../assets/mobile/lesson-23/index.html) |
 | 24 · приходить, спать и повторение | [2 карточки](../assets/mobile/lesson-24-phone-cards.pdf) | [А4](../assets/print/lesson-24-study-card-a4.pdf) | [Смотреть](../assets/mobile/lesson-24/index.html) |
 | 25 · знакомство и диалог | [2 карточки](../assets/mobile/lesson-25-phone-cards.pdf) | [А4](../assets/print/lesson-25-study-card-a4.pdf) | [Смотреть](../assets/mobile/lesson-25/index.html) |
+| 26 · любимый день и распорядок | [2 карточки](../assets/mobile/lesson-26-phone-cards.pdf) | [А4](../assets/print/lesson-26-study-card-a4.pdf) | [Смотреть](../assets/mobile/lesson-26/index.html) |
+| 27 · покупки, цены и сдача | [2 карточки](../assets/mobile/lesson-27-phone-cards.pdf) | [А4](../assets/print/lesson-27-study-card-a4.pdf) | [Смотреть](../assets/mobile/lesson-27/index.html) |
 
 Состав и источники: [урок 01](lesson-01.md), [урок 02](lesson-02.md),
 [урок 03](lesson-03-current.md), [урок 04](lesson-04-current.md), [урок 05](lesson-05-current.md),

@@ -30,6 +30,8 @@ LESSONS = [
     'lesson-23-current.md',
     'lesson-24-current.md',
     'lesson-25-current.md',
+    'lesson-26-current.md',
+    'lesson-27-current.md',
 ]
 EXPECTED = ['Что освоить', 'Разбор', 'Практика перед домашкой',
             'Домашнее задание']
