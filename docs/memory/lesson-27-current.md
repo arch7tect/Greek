@@ -8,3 +8,5 @@
 - [Сумма и количество](../assets/mobile/lesson-27/lesson-27-card-02.png)
 
 [Урок](../lessons/lesson-27-current.md) · [Задание](../homework/lesson-27-current.md)
+
+[Сквозная карточка 26 «Покупки и оплата»](../assets/mobile/core/card-26.png)
