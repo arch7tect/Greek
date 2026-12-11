@@ -50,6 +50,8 @@
 | 25 · знакомство и диалог | [2 карточки](../assets/mobile/lesson-25-phone-cards.pdf) | [А4](../assets/print/lesson-25-study-card-a4.pdf) | [Смотреть](../assets/mobile/lesson-25/index.html) |
 | 26 · любимый день и распорядок | [2 карточки](../assets/mobile/lesson-26-phone-cards.pdf) | [А4](../assets/print/lesson-26-study-card-a4.pdf) | [Смотреть](../assets/mobile/lesson-26/index.html) |
 | 27 · покупки, цены и сдача | [2 карточки](../assets/mobile/lesson-27-phone-cards.pdf) | [А4](../assets/print/lesson-27-study-card-a4.pdf) | [Смотреть](../assets/mobile/lesson-27/index.html) |
+| 28 · артикли, булочная и кафе | [2 карточки](../assets/mobile/lesson-28-phone-cards.pdf) | [А4](../assets/print/lesson-28-study-card-a4.pdf) | [Смотреть](../assets/mobile/lesson-28/index.html) |
+| 29 · фрукты, овощи и покупки на рынке | [2 карточки](../assets/mobile/lesson-29-phone-cards.pdf) | [А4](../assets/print/lesson-29-study-card-a4.pdf) | [Смотреть](../assets/mobile/lesson-29/index.html) |
 
 Состав и источники: [урок 01](lesson-01.md), [урок 02](lesson-02.md),
 [урок 03](lesson-03-current.md), [урок 04](lesson-04-current.md), [урок 05](lesson-05-current.md),

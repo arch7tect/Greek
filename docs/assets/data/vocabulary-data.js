@@ -1,7 +1,7 @@
 window.GREEK_VOCABULARY = {
   "source": "docs/vocabulary/lesson-*.md",
-  "total": 1178,
-  "core": 871,
+  "total": 1226,
+  "core": 919,
   "topics": {
     "calendar": {
       "title": "Календарь",
@@ -414,6 +414,14 @@ window.GREEK_VOCABULARY = {
     "27": {
       "total": 35,
       "core": 32
+    },
+    "28": {
+      "total": 44,
+      "core": 39
+    },
+    "29": {
+      "total": 49,
+      "core": 43
     }
   },
   "words": [
@@ -690,7 +698,8 @@ window.GREEK_VOCABULARY = {
         "12",
         "16",
         "17",
-        "23"
+        "23",
+        "28"
       ],
       "greek": "ο καφές",
       "transcription": "[o kaˈfes]",
@@ -1025,7 +1034,9 @@ window.GREEK_VOCABULARY = {
       "lesson": "01",
       "lessons": [
         "01",
-        "27"
+        "27",
+        "28",
+        "29"
       ],
       "greek": "η τιμή",
       "transcription": "[i tiˈmi]",
@@ -1267,7 +1278,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "02",
       "lessons": [
         "02",
-        "27"
+        "27",
+        "28"
       ],
       "greek": "το γάλα",
       "transcription": "[to ˈɣala]",
@@ -1751,7 +1763,8 @@ window.GREEK_VOCABULARY = {
       "id": "η μπανάνα",
       "lesson": "02",
       "lessons": [
-        "02"
+        "02",
+        "29"
       ],
       "greek": "η μπανάνα",
       "transcription": "[i baˈnana]",
@@ -1875,7 +1888,8 @@ window.GREEK_VOCABULARY = {
       "id": "η ντομάτα",
       "lesson": "02",
       "lessons": [
-        "02"
+        "02",
+        "29"
       ],
       "greek": "η ντομάτα",
       "transcription": "[i doˈmata]",
@@ -2563,7 +2577,8 @@ window.GREEK_VOCABULARY = {
       "id": "ένα",
       "lesson": "04",
       "lessons": [
-        "04"
+        "04",
+        "28"
       ],
       "greek": "ένα",
       "transcription": "[ˈena]",
@@ -3095,7 +3110,8 @@ window.GREEK_VOCABULARY = {
       "lessons": [
         "05",
         "19",
-        "27"
+        "27",
+        "29"
       ],
       "greek": "αγοράζω",
       "transcription": "[aɣoˈrazo]",
@@ -4694,7 +4710,8 @@ window.GREEK_VOCABULARY = {
       "id": "η ζάχαρη",
       "lesson": "06",
       "lessons": [
-        "06"
+        "06",
+        "28"
       ],
       "greek": "η ζάχαρη",
       "transcription": "[i ˈzahari]",
@@ -5186,7 +5203,8 @@ window.GREEK_VOCABULARY = {
       "lessons": [
         "06",
         "10",
-        "27"
+        "27",
+        "28"
       ],
       "greek": "το ψωμί",
       "transcription": "[to psoˈmi]",
@@ -6447,7 +6465,8 @@ window.GREEK_VOCABULARY = {
       "id": "το σάντουιτς",
       "lesson": "08",
       "lessons": [
-        "08"
+        "08",
+        "28"
       ],
       "greek": "το σάντουιτς",
       "transcription": "[to ˈsanduits]",
@@ -7024,7 +7043,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "09",
       "lessons": [
         "09",
-        "10"
+        "10",
+        "29"
       ],
       "greek": "ο μανάβης",
       "transcription": "[o maˈnavis]",
@@ -7037,7 +7057,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "09",
       "lessons": [
         "09",
-        "10"
+        "10",
+        "29"
       ],
       "greek": "το μανάβικο",
       "transcription": "[to maˈnaviko]",
@@ -7050,7 +7071,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "09",
       "lessons": [
         "09",
-        "10"
+        "10",
+        "29"
       ],
       "greek": "η μανάβισσα",
       "transcription": "[i maˈnavisa]",
@@ -8105,7 +8127,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "10",
       "lessons": [
         "10",
-        "27"
+        "27",
+        "28"
       ],
       "greek": "ο φούρνος",
       "transcription": "[o ˈfurnos]",
@@ -8312,7 +8335,8 @@ window.GREEK_VOCABULARY = {
       "id": "γλυκός",
       "lesson": "11",
       "lessons": [
-        "11"
+        "11",
+        "28"
       ],
       "greek": "γλυκός",
       "transcription": "[ɣliˈkos]",
@@ -8807,7 +8831,8 @@ window.GREEK_VOCABULARY = {
       "lessons": [
         "11",
         "12",
-        "23"
+        "23",
+        "28"
       ],
       "greek": "το τσάι",
       "transcription": "[to ˈtsai]",
@@ -8836,7 +8861,8 @@ window.GREEK_VOCABULARY = {
       "lessons": [
         "11",
         "12",
-        "23"
+        "23",
+        "28"
       ],
       "greek": "η τυρόπιτα",
       "transcription": "[i tiˈropita]",
@@ -8988,7 +9014,9 @@ window.GREEK_VOCABULARY = {
       "lesson": "12",
       "lessons": [
         "12",
-        "27"
+        "27",
+        "28",
+        "29"
       ],
       "greek": "το ευρώ",
       "transcription": "[to evˈro]",
@@ -9040,7 +9068,8 @@ window.GREEK_VOCABULARY = {
         "12",
         "13",
         "19",
-        "27"
+        "27",
+        "29"
       ],
       "greek": "το λεπτό",
       "transcription": "[to leˈpto]",
@@ -9781,7 +9810,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "13",
       "lessons": [
         "13",
-        "14"
+        "14",
+        "29"
       ],
       "greek": "η λαϊκή",
       "transcription": "[i laiˈki]",
@@ -11721,7 +11751,8 @@ window.GREEK_VOCABULARY = {
       "id": "το κουλούρι",
       "lesson": "15",
       "lessons": [
-        "15"
+        "15",
+        "28"
       ],
       "greek": "το κουλούρι",
       "transcription": "[to kuˈluri]",
@@ -12013,7 +12044,8 @@ window.GREEK_VOCABULARY = {
       "id": "το καρπούζι",
       "lesson": "16",
       "lessons": [
-        "16"
+        "16",
+        "29"
       ],
       "greek": "το καρπούζι",
       "transcription": "[to karˈpuzi]",
@@ -12127,7 +12159,8 @@ window.GREEK_VOCABULARY = {
       "id": "το πεπόνι",
       "lesson": "16",
       "lessons": [
-        "16"
+        "16",
+        "29"
       ],
       "greek": "το πεπόνι",
       "transcription": "[to peˈponi]",
@@ -12187,7 +12220,8 @@ window.GREEK_VOCABULARY = {
       "id": "το ροδάκινο",
       "lesson": "16",
       "lessons": [
-        "16"
+        "16",
+        "29"
       ],
       "greek": "το ροδάκινο",
       "transcription": "[to roˈðakino]",
@@ -12334,7 +12368,8 @@ window.GREEK_VOCABULARY = {
       "lesson": "17",
       "lessons": [
         "17",
-        "27"
+        "27",
+        "28"
       ],
       "greek": "η απόδειξη",
       "transcription": "[i aˈpoðiksi]",
@@ -12609,7 +12644,8 @@ window.GREEK_VOCABULARY = {
       "id": "ψωνίζω",
       "lesson": "17",
       "lessons": [
-        "17"
+        "17",
+        "29"
       ],
       "greek": "ψωνίζω",
       "transcription": "[psoˈnizo]",
@@ -13556,7 +13592,8 @@ window.GREEK_VOCABULARY = {
         "19",
         "20",
         "21",
-        "27"
+        "27",
+        "28"
       ],
       "greek": "κοστίζω",
       "transcription": "[koˈstizo]",
@@ -13702,7 +13739,8 @@ window.GREEK_VOCABULARY = {
       "id": "πληρώνω",
       "lesson": "19",
       "lessons": [
-        "19"
+        "19",
+        "29"
       ],
       "greek": "πληρώνω",
       "transcription": "[pliˈrono]",
@@ -14215,7 +14253,9 @@ window.GREEK_VOCABULARY = {
       "lesson": "20",
       "lessons": [
         "20",
-        "27"
+        "27",
+        "28",
+        "29"
       ],
       "greek": "θα ήθελα",
       "transcription": "[θa ˈiθela]",
@@ -14813,7 +14853,8 @@ window.GREEK_VOCABULARY = {
       "id": "το βούτημα",
       "lesson": "23",
       "lessons": [
-        "23"
+        "23",
+        "28"
       ],
       "greek": "το βούτημα",
       "transcription": "[to ˈvutima]",
@@ -14885,7 +14926,8 @@ window.GREEK_VOCABULARY = {
       "id": "το λαχανικό",
       "lesson": "23",
       "lessons": [
-        "23"
+        "23",
+        "29"
       ],
       "greek": "το λαχανικό",
       "transcription": "[to lahaniˈko]",
@@ -15006,7 +15048,8 @@ window.GREEK_VOCABULARY = {
       "id": "η σειρά",
       "lesson": "23",
       "lessons": [
-        "23"
+        "23",
+        "29"
       ],
       "greek": "η σειρά",
       "transcription": "[i siˈra]",
@@ -15043,7 +15086,8 @@ window.GREEK_VOCABULARY = {
       "id": "η τούρτα",
       "lesson": "23",
       "lessons": [
-        "23"
+        "23",
+        "28"
       ],
       "greek": "η τούρτα",
       "transcription": "[i ˈturta]",
@@ -15067,7 +15111,8 @@ window.GREEK_VOCABULARY = {
       "id": "το φρούτο",
       "lesson": "23",
       "lessons": [
-        "23"
+        "23",
+        "29"
       ],
       "greek": "το φρούτο",
       "transcription": "[to ˈfruto]",
@@ -15452,7 +15497,8 @@ window.GREEK_VOCABULARY = {
       "id": "το εικοσάευρο",
       "lesson": "27",
       "lessons": [
-        "27"
+        "27",
+        "28"
       ],
       "greek": "το εικοσάευρο",
       "transcription": "[to ikoˈsaevro]",
@@ -15476,7 +15522,9 @@ window.GREEK_VOCABULARY = {
       "id": "Κάτι άλλο;",
       "lesson": "27",
       "lessons": [
-        "27"
+        "27",
+        "28",
+        "29"
       ],
       "greek": "Κάτι άλλο;",
       "transcription": "[ˈkati ˈalo]",
@@ -15524,7 +15572,9 @@ window.GREEK_VOCABULARY = {
       "id": "Πόσο κάνουν όλα μαζί;",
       "lesson": "27",
       "lessons": [
-        "27"
+        "27",
+        "28",
+        "29"
       ],
       "greek": "Πόσο κάνουν όλα μαζί;",
       "transcription": "[ˈposo ˈkanun ˈola maˈzi]",
@@ -15536,7 +15586,9 @@ window.GREEK_VOCABULARY = {
       "id": "τα ρέστα",
       "lesson": "27",
       "lessons": [
-        "27"
+        "27",
+        "28",
+        "29"
       ],
       "greek": "τα ρέστα",
       "transcription": "[ta ˈresta]",
@@ -15578,6 +15630,583 @@ window.GREEK_VOCABULARY = {
       "transcription": "[ta psiˈla]",
       "meaning": "мелочь",
       "note": "в денежном значении мн. ч.",
+      "core": true
+    },
+    {
+      "id": "το γαλακτομπούρεκο",
+      "lesson": "28",
+      "lessons": [
+        "28"
+      ],
+      "greek": "το γαλακτομπούρεκο",
+      "transcription": "[to ɣalaktobuˈreko]",
+      "meaning": "слоёный пирог с заварным кремом",
+      "note": "τα γαλακτομπούρεκα [ta ɣalaktobuˈreka]",
+      "core": true
+    },
+    {
+      "id": "ο γαλλικός καφές",
+      "lesson": "28",
+      "lessons": [
+        "28"
+      ],
+      "greek": "ο γαλλικός καφές",
+      "transcription": "[o ɣaliˈkos kaˈfes]",
+      "meaning": "фильтр-кофе",
+      "note": "οι γαλλικοί καφέδες [i ɣaliˈki kaˈfeðes]",
+      "core": true
+    },
+    {
+      "id": "το γραμμάριο",
+      "lesson": "28",
+      "lessons": [
+        "28"
+      ],
+      "greek": "το γραμμάριο",
+      "transcription": "[to ɣraˈmario]",
+      "meaning": "грамм",
+      "note": "τα γραμμάρια [ta ɣraˈmarya]",
+      "core": true
+    },
+    {
+      "id": "ενάμισι κιλό",
+      "lesson": "28",
+      "lessons": [
+        "28"
+      ],
+      "greek": "ενάμισι κιλό",
+      "transcription": "[eˈnamisi kiˈlo]",
+      "meaning": "полтора килограмма",
+      "note": "1500 г",
+      "core": true
+    },
+    {
+      "id": "ένας",
+      "lesson": "28",
+      "lessons": [
+        "28"
+      ],
+      "greek": "ένας",
+      "transcription": "[ˈenas]",
+      "meaning": "один, неопределённый артикль мужского рода",
+      "note": "έναν [ˈenan] — винительный",
+      "core": true
+    },
+    {
+      "id": "ο εσπρέσο",
+      "lesson": "28",
+      "lessons": [
+        "28"
+      ],
+      "greek": "ο εσπρέσο",
+      "transcription": "[o eˈspreso]",
+      "meaning": "эспрессо",
+      "note": "οι εσπρέσο [i eˈspreso]",
+      "core": true
+    },
+    {
+      "id": "ο καπουτσίνο",
+      "lesson": "28",
+      "lessons": [
+        "28"
+      ],
+      "greek": "ο καπουτσίνο",
+      "transcription": "[o kapuˈtsino]",
+      "meaning": "капучино",
+      "note": "οι καπουτσίνο [i kapuˈtsino]",
+      "core": true
+    },
+    {
+      "id": "το κέικ",
+      "lesson": "28",
+      "lessons": [
+        "28"
+      ],
+      "greek": "το κέικ",
+      "transcription": "[to ˈkeik]",
+      "meaning": "кекс",
+      "note": "τα κέικ [ta ˈkeik]",
+      "core": true
+    },
+    {
+      "id": "το κιλό",
+      "lesson": "28",
+      "lessons": [
+        "28",
+        "29"
+      ],
+      "greek": "το κιλό",
+      "transcription": "[to kiˈlo]",
+      "meaning": "килограмм",
+      "note": "τα κιλά [ta kiˈla]",
+      "core": true
+    },
+    {
+      "id": "το κουλουράκι",
+      "lesson": "28",
+      "lessons": [
+        "28"
+      ],
+      "greek": "το κουλουράκι",
+      "transcription": "[to kuluˈraki]",
+      "meaning": "небольшое печенье",
+      "note": "τα κουλουράκια [ta kuluˈrakya]",
+      "core": true
+    },
+    {
+      "id": "το κριτσίνι",
+      "lesson": "28",
+      "lessons": [
+        "28"
+      ],
+      "greek": "το κριτσίνι",
+      "transcription": "[to kriˈtsini]",
+      "meaning": "хлебная палочка",
+      "note": "τα κριτσίνια [ta kriˈtsinya]",
+      "core": true
+    },
+    {
+      "id": "το κρουασάν",
+      "lesson": "28",
+      "lessons": [
+        "28"
+      ],
+      "greek": "το κρουασάν",
+      "transcription": "[to kruaˈsan]",
+      "meaning": "круассан",
+      "note": "τα κρουασάν [ta kruaˈsan]",
+      "core": true
+    },
+    {
+      "id": "μέτριος",
+      "lesson": "28",
+      "lessons": [
+        "28"
+      ],
+      "greek": "μέτριος",
+      "transcription": "[ˈmetrios]",
+      "meaning": "средний, о кофе умеренно сладкий",
+      "note": "μέτριο [ˈmetrio] — форма при заказе кофе",
+      "core": true
+    },
+    {
+      "id": "μία",
+      "lesson": "28",
+      "lessons": [
+        "28"
+      ],
+      "greek": "μία",
+      "transcription": "[ˈmia]",
+      "meaning": "одна, неопределённый артикль женского рода",
+      "note": "μια [mya] — односложный вариант",
+      "core": true
+    },
+    {
+      "id": "μισό κιλό",
+      "lesson": "28",
+      "lessons": [
+        "28"
+      ],
+      "greek": "μισό κιλό",
+      "transcription": "[miˈso kiˈlo]",
+      "meaning": "полкило",
+      "note": "500 г",
+      "core": true
+    },
+    {
+      "id": "το προφιτερόλ",
+      "lesson": "28",
+      "lessons": [
+        "28"
+      ],
+      "greek": "το προφιτερόλ",
+      "transcription": "[to profiteˈrol]",
+      "meaning": "профитроль, десерт",
+      "note": "τα προφιτερόλ [ta profiteˈrol]",
+      "core": true
+    },
+    {
+      "id": "σκέτος",
+      "lesson": "28",
+      "lessons": [
+        "28"
+      ],
+      "greek": "σκέτος",
+      "transcription": "[ˈsketos]",
+      "meaning": "без добавок, о кофе без сахара",
+      "note": "σκέτο [ˈsketo] — форма при заказе кофе",
+      "core": true
+    },
+    {
+      "id": "η σπανακόπιτα",
+      "lesson": "28",
+      "lessons": [
+        "28"
+      ],
+      "greek": "η σπανακόπιτα",
+      "transcription": "[i spanaˈkopita]",
+      "meaning": "пирог со шпинатом",
+      "note": "οι σπανακόπιτες [i spanaˈkopites]",
+      "core": true
+    },
+    {
+      "id": "η στέβια",
+      "lesson": "28",
+      "lessons": [
+        "28"
+      ],
+      "greek": "η στέβια",
+      "transcription": "[i ˈstevia]",
+      "meaning": "стевия",
+      "note": "в заказе напитка обычно ед. ч.",
+      "core": true
+    },
+    {
+      "id": "τρία τέταρτα",
+      "lesson": "28",
+      "lessons": [
+        "28"
+      ],
+      "greek": "τρία τέταρτα",
+      "transcription": "[ˈtria ˈtetarta]",
+      "meaning": "три четверти",
+      "note": "в булочной 750 г",
+      "core": true
+    },
+    {
+      "id": "το τσουρέκι",
+      "lesson": "28",
+      "lessons": [
+        "28"
+      ],
+      "greek": "το τσουρέκι",
+      "transcription": "[to tsuˈreki]",
+      "meaning": "сладкая сдобная плетёнка",
+      "note": "τα τσουρέκια [ta tsuˈrekya]",
+      "core": true
+    },
+    {
+      "id": "ο φραπέ",
+      "lesson": "28",
+      "lessons": [
+        "28"
+      ],
+      "greek": "ο φραπέ",
+      "transcription": "[o fraˈpe]",
+      "meaning": "фраппе, холодный взбитый кофе",
+      "note": "οι φραπέ [i fraˈpe]",
+      "core": true
+    },
+    {
+      "id": "το αγγουράκι",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "το αγγουράκι",
+      "transcription": "[to aŋguˈraki]",
+      "meaning": "огурчик",
+      "note": "τα αγγουράκια [ta aŋguˈrakya]",
+      "core": true
+    },
+    {
+      "id": "το αγγούρι",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "το αγγούρι",
+      "transcription": "[to aˈŋguri]",
+      "meaning": "огурец",
+      "note": "τα αγγούρια [ta aŋˈgurya]",
+      "core": true
+    },
+    {
+      "id": "αριστερά από",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "αριστερά από",
+      "transcription": "[aristeˈra aˈpo]",
+      "meaning": "слева от",
+      "note": "ориентир в винительном",
+      "core": true
+    },
+    {
+      "id": "το αχλάδι",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "το αχλάδι",
+      "transcription": "[to aˈhlaði]",
+      "meaning": "груша",
+      "note": "τα αχλάδια [ta aˈhlaðya]",
+      "core": true
+    },
+    {
+      "id": "το βερίκοκο",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "το βερίκοκο",
+      "transcription": "[to veˈrikoko]",
+      "meaning": "абрикос",
+      "note": "τα βερίκοκα [ta veˈrikoka]",
+      "core": true
+    },
+    {
+      "id": "δεξιά από",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "δεξιά από",
+      "transcription": "[ðeksiˈa aˈpo]",
+      "meaning": "справа от",
+      "note": "ориентир в винительном",
+      "core": true
+    },
+    {
+      "id": "ζυγίζω",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "ζυγίζω",
+      "transcription": "[ziˈyizo]",
+      "meaning": "взвешиваю",
+      "note": "глагол",
+      "core": true
+    },
+    {
+      "id": "κάθετος",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "κάθετος",
+      "transcription": "[ˈkaθetos]",
+      "meaning": "вертикальный",
+      "note": "κάθετη / κάθετο [ˈkaθeti / ˈkaθeto]",
+      "core": true
+    },
+    {
+      "id": "το καρότο",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "το καρότο",
+      "transcription": "[to kaˈroto]",
+      "meaning": "морковь",
+      "note": "τα καρότα [ta kaˈrota]",
+      "core": true
+    },
+    {
+      "id": "κάτω από",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "κάτω από",
+      "transcription": "[ˈkato aˈpo]",
+      "meaning": "под",
+      "note": "ориентир в винительном",
+      "core": true
+    },
+    {
+      "id": "το κεράσι",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "το κεράσι",
+      "transcription": "[to keˈrasi]",
+      "meaning": "черешня",
+      "note": "τα κεράσια [ta keˈrasya]",
+      "core": true
+    },
+    {
+      "id": "το κολοκυθάκι",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "το κολοκυθάκι",
+      "transcription": "[to kolokiˈθaki]",
+      "meaning": "кабачок",
+      "note": "τα κολοκυθάκια [ta kolokiˈθakya]",
+      "core": true
+    },
+    {
+      "id": "το κρεμμύδι",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "το κρεμμύδι",
+      "transcription": "[to kreˈmiði]",
+      "meaning": "репчатый лук",
+      "note": "τα κρεμμύδια [ta kreˈmiðya]",
+      "core": true
+    },
+    {
+      "id": "το λάχανο",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "το λάχανο",
+      "transcription": "[to ˈlahano]",
+      "meaning": "капуста",
+      "note": "τα λάχανα [ta ˈlahana]",
+      "core": true
+    },
+    {
+      "id": "το λεμόνι",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "το λεμόνι",
+      "transcription": "[to leˈmoni]",
+      "meaning": "лимон",
+      "note": "τα λεμόνια [ta leˈmonya]",
+      "core": true
+    },
+    {
+      "id": "το μανταρίνι",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "το μανταρίνι",
+      "transcription": "[to mandaˈrini]",
+      "meaning": "мандарин",
+      "note": "τα μανταρίνια [ta mandaˈrinya]",
+      "core": true
+    },
+    {
+      "id": "το μαρούλι",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "το μαρούλι",
+      "transcription": "[to maˈruli]",
+      "meaning": "листовой салат, латук",
+      "note": "τα μαρούλια [ta maˈrulya]",
+      "core": true
+    },
+    {
+      "id": "η μελιτζάνα",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "η μελιτζάνα",
+      "transcription": "[i meliˈdzana]",
+      "meaning": "баклажан",
+      "note": "οι μελιτζάνες [i meliˈdzanes]",
+      "core": true
+    },
+    {
+      "id": "το μήλο",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "το μήλο",
+      "transcription": "[to ˈmilo]",
+      "meaning": "яблоко",
+      "note": "τα μήλα [ta ˈmila]",
+      "core": true
+    },
+    {
+      "id": "πάνω από",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "πάνω από",
+      "transcription": "[ˈpano aˈpo]",
+      "meaning": "над",
+      "note": "ориентир в винительном",
+      "core": true
+    },
+    {
+      "id": "η πατάτα",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "η πατάτα",
+      "transcription": "[i paˈtata]",
+      "meaning": "картофель",
+      "note": "οι πατάτες [i paˈtates]",
+      "core": true
+    },
+    {
+      "id": "η πιπεριά",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "η πιπεριά",
+      "transcription": "[i pipeˈrya]",
+      "meaning": "перец",
+      "note": "οι πιπεριές [i pipeˈryes]",
+      "core": true
+    },
+    {
+      "id": "το πορτοκάλι",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "το πορτοκάλι",
+      "transcription": "[to portokaˈli]",
+      "meaning": "апельсин",
+      "note": "τα πορτοκάλια [ta portokaˈlya]",
+      "core": true
+    },
+    {
+      "id": "το σταφύλι",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "το σταφύλι",
+      "transcription": "[to staˈfili]",
+      "meaning": "виноград",
+      "note": "τα σταφύλια [ta staˈfilya]",
+      "core": true
+    },
+    {
+      "id": "στην ίδια κάθετη σειρά",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "στην ίδια κάθετη σειρά",
+      "transcription": "[stin ˈiðya ˈkaθeti siˈra]",
+      "meaning": "в том же столбце",
+      "note": "буквально «в том же вертикальном ряду»",
+      "core": true
+    },
+    {
+      "id": "η φράουλα",
+      "lesson": "29",
+      "lessons": [
+        "29"
+      ],
+      "greek": "η φράουλα",
+      "transcription": "[i ˈfraula]",
+      "meaning": "клубника",
+      "note": "οι φράουλες [i ˈfraules]",
       "core": true
     }
   ]

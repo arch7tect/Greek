@@ -17,6 +17,9 @@ WORK = 'taxidi-stin-ellada-1-workbook.pdf'
 GRAMMAR = 'afto-akrivos-a.pdf'
 # Verified assignments and printed/PDF mappings: docs/homework/lesson-*.md.
 PACKS = {
+    '29': [(WORK, [37]), ('../lessons/29/lesson-29-crates.jpg', [1])],
+    '28': [('../lessons/28/lesson-28-exercise-01.png', [1]),
+           ('../lessons/28/lesson-28-exercise-02.png', [1])],
     '27': [('../lessons/27/lesson-27-practice.pdf', [1, 2, 3, 4, 5])],
     '26': [(WORK, [34])],
     '25': [('../lessons/25/lesson-25-materials.pdf', [8])],
@@ -62,7 +65,7 @@ def main():
         writer = PdfWriter()
         for name, numbers in sources:
             source = BOOKS / name
-            if source.suffix.lower() == '.png':
+            if source.suffix.lower() in {'.png', '.jpg', '.jpeg'}:
                 # Keep the supplied exercise image intact, fitting it on A4.
                 image = ImageReader(str(source))
                 iw, ih = image.getSize()

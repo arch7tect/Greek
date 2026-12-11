@@ -68,3 +68,5 @@
 - [Урок 25 — знакомство и диалог](vocabulary.md?lesson=25)
 - [Урок 26 — любимый день и распорядок](vocabulary.md?lesson=26)
 - [Урок 27 — покупки, цены и сдача](vocabulary.md?lesson=27)
+- [Урок 28 — артикли, булочная и кафе](vocabulary.md?lesson=28)
+- [Урок 29 — фрукты, овощи и покупки на рынке](vocabulary.md?lesson=29)

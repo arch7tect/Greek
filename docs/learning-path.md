@@ -4,7 +4,11 @@
 
 ## Текущий проход
 
-Сейчас [урок 27 — покупки и цены](lessons/lesson-27-current.md). [Листы на следующее занятие](homework/lesson-27-current.md).
+Сейчас [урок 29 — фрукты, овощи и покупки на рынке](lessons/lesson-29-current.md). [Домашка](homework/lesson-29-current.md).
+
+[Урок 28](lessons/lesson-28-current.md) — артикли, булочная и кафе. [Домашка](homework/lesson-28-current.md) — артикль и диалог.
+
+[Урок 27](lessons/lesson-27-current.md) — покупки и цены. [Листы к занятию](homework/lesson-27-current.md).
 
 [Урок 26](lessons/lesson-26-current.md) — любимый день и аудирование. [Домашка](homework/lesson-26-current.md) — сочинение на 100 слов.
 
